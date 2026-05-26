@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelurahan Karanganom | Event</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="preloader"><div class="spinner"></div></div>
+  <div id="toast-container"></div>
+
+  <nav class="navbar glass flex-between">
+    <div class="logo">Karanganom</div>
+    <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="profil.html">Profil</a></li>
+      <li><a href="layanan.html">Layanan</a></li>
+      <li><a class="active-alt" href="event.html">Event</a></li>
+    </ul>
+  </nav>
+
+  <section class="section section-pt-lg text-center" style="background: var(--blue-600); color: #fff;">
+    <h1 class="title-lg">Agenda & Event Kelurahan</h1>
+    <p class="subtitle container-sm" style="color: var(--blue-100);">Ikuti dan unduh berkas keperluan agenda kegiatan masyarakat di Kelurahan Karanganom.</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="flex-center flex-wrap" style="margin-bottom: 3rem;">
+        <button data-filter="semua" class="filter-btn btn active">Semua</button>
+        <button data-filter="kesehatan" class="filter-btn btn">Kesehatan</button>
+        <button data-filter="budaya" class="filter-btn btn">Budaya</button>
+      </div>
+
+      <div id="event-grid" class="grid grid-3">
+        
+        <div class="glass event-card hover-lift">
+           <div class="event-img">
+             <img src="asset/pos.jpg" alt="Posyandu">
+             <span class="badge badge-kesehatan category-badge">Kesehatan</span>
+           </div>
+          <div class="event-body">
+            <p class="event-date"><i class="far fa-calendar-alt"></i> 02 Juni 2026</p>
+            <h3 class="title-sm">Posyandu Balita & Lansia</h3>
+            <p class="event-desc">Pemeriksaan kesehatan gratis balita, imunisasi, dan kontrol kesehatan lansia.</p>
+            <button data-file="asset/posy.pdf" data-filename="Form_Posyandu.pdf" class="btn btn-dark btn-download">
+              <i class="fas fa-download"></i> Formulir Pendaftaran
+            </button>
+          </div>
+        </div>
+
+        <div class="glass event-card hover-lift">
+          <div class="event-img">
+             <img src="asset/fest.jpg" alt="Festival">
+             <span class="badge badge-budaya category-badge">Budaya</span>
+          </div>
+          <div class="event-body">
+            <p class="event-date"><i class="far fa-calendar-alt"></i> 17 Agustus 2026</p>
+            <h3 class="title-sm">Festival Budaya & UMKM</h3>
+            <p class="event-desc">Perayaan kemerdekaan dengan pentas seni lokal dan bazar produk UMKM warga.</p>
+            <button data-file="asset/POSTER ASAS BUDAYA.jpg" data-filename="Poster.jpg" class="btn btn-dark btn-download">
+              <i class="fas fa-download"></i> Unduh Poster
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="border-top: 1px solid var(--border-color);">
+    <div class="container text-center">
+      <h3 class="title-sm">Kelurahan Karanganom</h3>
+      <p class="event-desc">Kec. Klaten Utara, Kab. Klaten, Prov. Jawa Tengah</p>
+      <br>
+      <div id="dynamic-assets" class="grid grid-4"></div>
+    </div>
+  </section>
+
+  <footer style="padding: 1.5rem; text-align: center;">
+    &copy; 2026 Pemerintah Kelurahan Karanganom. All rights reserved.
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

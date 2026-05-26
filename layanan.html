@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelurahan Karanganom | Layanan</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="preloader"><div class="spinner"></div></div>
+
+  <nav class="navbar glass flex-between">
+    <div class="logo">Karanganom</div>
+    <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="profil.html">Profil</a></li>
+      <li><a class="active-alt" href="layanan.html">Layanan</a></li>
+      <li><a href="event.html">Event</a></li>
+    </ul>
+  </nav>
+
+  <section class="section section-pt-lg text-center">
+    <h1 class="title-lg">Layanan Publik</h1>
+    <p class="subtitle container-sm">Temukan panduan dan persyaratan administrasi dengan mudah.</p>
+    
+    <div class="search-wrapper glass">
+      <i class="fas fa-search search-icon"></i>
+      <input id="searchInput" type="text" placeholder="Cari layanan (misal: KTP, SKTM)..." class="search-input">
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0; min-height: 400px;">
+    <div class="container-sm grid grid-2">
+      
+      <div id="noResults" class="hidden text-center" style="grid-column: 1 / -1; padding: 3rem 0;">
+        <div class="title-md" style="color: var(--border-color);"><i class="fas fa-search-minus"></i></div>
+        <h3 class="title-sm" style="color: var(--text-muted);">Layanan tidak ditemukan</h3>
+        <p class="event-desc">Silakan coba dengan kata kunci yang berbeda.</p>
+      </div>
+
+      <div class="glass card hover-lift">
+        <div class="flex items-center gap-4" style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem;">
+          <div class="text-blue title-sm" style="margin: 0;"><i class="fas fa-id-card"></i></div>
+          <h3 class="title-sm" style="margin: 0;">Kependudukan</h3>
+        </div>
+        <ul style="display: flex; flex-direction: column; gap: 1rem;">
+          <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow"></i> <span>Pembuatan KTP</span></li>
+          <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow"></i> <span>Kartu Keluarga (KK)</span></li>
+          <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow"></i> <span>Surat Keterangan Domisili</span></li>
+          <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow"></i> <span>Surat Keterangan Pindah</span></li>
+        </ul>
+      </div>
+
+      <div class="glass card hover-lift">
+        <div class="flex items-center gap-4" style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem;">
+          <div class="text-green title-sm" style="margin: 0;"><i class="fas fa-hands-helping"></i></div>
+          <h3 class="title-sm" style="margin: 0;">Pelayanan Sosial</h3>
+        </div>
+        <ul style="display: flex; flex-direction: column; gap: 1rem;">
+          <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow"></i> <span>SKTM (Tidak Mampu)</span></li>
+          <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow"></i> <span>Pengantar Nikah</span></li>
+          <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow"></i> <span>Surat Keterangan Kelahiran</span></li>
+          <li class="flex items-center gap-2"><i class="fas fa-check-circle text-yellow"></i> <span>Legalisasi Dokumen</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <footer style="padding: 1.5rem; text-align: center;">
+    &copy; 2026 Pemerintah Kelurahan Karanganom. All rights reserved.
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
